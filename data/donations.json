@@ -1,0 +1,128 @@
+[
+  {
+    "donation_id": "DON-DEMO-201",
+    "name": "Rohan Kapoor (Demo)",
+    "contact": "+91-90000-00201",
+    "locality": "Connaught Place",
+    "item_type": "Blankets",
+    "quantity_total": 10,
+    "quantity_allocated": 10,
+    "quantity_available": 0,
+    "description": "Freshly laundered double-layer blankets. [Fictional demo record]",
+    "status": "Fully Allocated",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-001",
+        "request_id": "REQ-DEMO-101",
+        "requester_name": "Asha Shelter Home (Demo)",
+        "requester_locality": "Connaught Place",
+        "item_type": "Blankets",
+        "quantity_allocated": 10,
+        "matched_at": "2026-12-10T10:15:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-10T09:00:00+00:00",
+    "updated_at": "2026-12-10T10:15:00+00:00"
+  },
+  {
+    "donation_id": "DON-DEMO-202",
+    "name": "Meera Nair (Demo)",
+    "contact": "demo.meera@example.org",
+    "locality": "Lajpat Nagar",
+    "item_type": "Jackets",
+    "quantity_total": 5,
+    "quantity_allocated": 5,
+    "quantity_available": 0,
+    "description": "Gently used padded winter jackets. [Fictional demo record]",
+    "status": "Fully Allocated",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-002",
+        "request_id": "REQ-DEMO-102",
+        "requester_name": "Sunrise Community Kitchen (Demo)",
+        "requester_locality": "Lajpat Nagar",
+        "item_type": "Jackets",
+        "quantity_allocated": 5,
+        "matched_at": "2026-12-12T11:20:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-12T10:30:00+00:00",
+    "updated_at": "2026-12-12T11:20:00+00:00"
+  },
+  {
+    "donation_id": "DON-DEMO-203",
+    "name": "Campus Kindness Club (Demo)",
+    "contact": "demo.club@example.org",
+    "locality": "Karol Bagh",
+    "item_type": "Woollen Socks",
+    "quantity_total": 25,
+    "quantity_allocated": 20,
+    "quantity_available": 5,
+    "description": "Brand-new woollen sock pairs from college drive. [Fictional demo record]",
+    "status": "Partially Allocated",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-003",
+        "request_id": "REQ-DEMO-104",
+        "requester_name": "Karol Bagh Relief Point (Demo)",
+        "requester_locality": "Karol Bagh",
+        "item_type": "Woollen Socks",
+        "quantity_allocated": 20,
+        "matched_at": "2026-12-15T15:05:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-15T13:30:00+00:00",
+    "updated_at": "2026-12-15T15:05:00+00:00"
+  },
+  {
+    "donation_id": "DON-DEMO-204",
+    "name": "Vikram Deshmukh (Demo)",
+    "contact": "+91-90000-00204",
+    "locality": "Rohini",
+    "item_type": "Sweaters",
+    "quantity_total": 7,
+    "quantity_allocated": 0,
+    "quantity_available": 7,
+    "description": "Clean knitted sweaters ready to match! [Fictional demo record]",
+    "status": "Available",
+    "allocations": [],
+    "is_demo": true,
+    "created_at": "2026-12-16T08:15:00+00:00",
+    "updated_at": "2026-12-16T08:15:00+00:00"
+  },
+  {
+    "donation_id": "DON-DEMO-205",
+    "name": "Ananya Verma (Demo)",
+    "contact": "demo.ananya@example.org",
+    "locality": "Lajpat Nagar",
+    "item_type": "Jackets",
+    "quantity_total": 4,
+    "quantity_allocated": 0,
+    "quantity_available": 4,
+    "description": "Warm hooded jackets, ideal to finish open request. [Fictional demo record]",
+    "status": "Available",
+    "allocations": [],
+    "is_demo": true,
+    "created_at": "2026-12-18T11:00:00+00:00",
+    "updated_at": "2026-12-18T11:00:00+00:00"
+  },
+  {
+    "donation_id": "DON-DEMO-206",
+    "name": "Green Park Volunteers (Demo)",
+    "contact": "+91-90000-00206",
+    "locality": "Connaught Place",
+    "item_type": "Blankets",
+    "quantity_total": 12,
+    "quantity_allocated": 0,
+    "quantity_available": 12,
+    "description": "Extra fleece blankets available for evening pickup. [Fictional demo record]",
+    "status": "Available",
+    "allocations": [],
+    "is_demo": true,
+    "created_at": "2026-12-18T16:40:00+00:00",
+    "updated_at": "2026-12-18T16:40:00+00:00"
+  }
+]

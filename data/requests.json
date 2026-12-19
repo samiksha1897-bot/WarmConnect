@@ -1,0 +1,107 @@
+[
+  {
+    "request_id": "REQ-DEMO-101",
+    "name": "Asha Shelter Home (Demo)",
+    "contact": "demo.asha@example.org",
+    "locality": "Connaught Place",
+    "item_type": "Blankets",
+    "quantity_requested": 10,
+    "quantity_matched": 10,
+    "description": "Heavy woollen blankets for night shelter residents. [Fictional demo record]",
+    "status": "Fulfilled",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-001",
+        "donation_id": "DON-DEMO-201",
+        "donor_name": "Rohan Kapoor (Demo)",
+        "donor_locality": "Connaught Place",
+        "item_type": "Blankets",
+        "quantity_allocated": 10,
+        "matched_at": "2026-12-10T10:15:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-10T08:00:00+00:00",
+    "updated_at": "2026-12-11T14:30:00+00:00"
+  },
+  {
+    "request_id": "REQ-DEMO-102",
+    "name": "Sunrise Community Kitchen (Demo)",
+    "contact": "+91-90000-00102",
+    "locality": "Lajpat Nagar",
+    "item_type": "Jackets",
+    "quantity_requested": 8,
+    "quantity_matched": 5,
+    "description": "Adult winter jackets (M/L/XL) for outdoor workers. [Fictional demo record]",
+    "status": "Partially Matched",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-002",
+        "donation_id": "DON-DEMO-202",
+        "donor_name": "Meera Nair (Demo)",
+        "donor_locality": "Lajpat Nagar",
+        "item_type": "Jackets",
+        "quantity_allocated": 5,
+        "matched_at": "2026-12-12T11:20:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-12T09:10:00+00:00",
+    "updated_at": "2026-12-12T11:20:00+00:00"
+  },
+  {
+    "request_id": "REQ-DEMO-103",
+    "name": "Vidya Night School (Demo)",
+    "contact": "demo.vidya@example.org",
+    "locality": "Rohini",
+    "item_type": "Sweaters",
+    "quantity_requested": 12,
+    "quantity_matched": 0,
+    "description": "Warm sweaters for school children aged 8–14. [Fictional demo record]",
+    "status": "Pending",
+    "allocations": [],
+    "is_demo": true,
+    "created_at": "2026-12-14T10:00:00+00:00",
+    "updated_at": "2026-12-14T10:00:00+00:00"
+  },
+  {
+    "request_id": "REQ-DEMO-104",
+    "name": "Karol Bagh Relief Point (Demo)",
+    "contact": "+91-90000-00104",
+    "locality": "Karol Bagh",
+    "item_type": "Woollen Socks",
+    "quantity_requested": 20,
+    "quantity_matched": 20,
+    "description": "Clean pairs of thick woollen socks. [Fictional demo record]",
+    "status": "Matched",
+    "allocations": [
+      {
+        "match_id": "MAT-DEMO-003",
+        "donation_id": "DON-DEMO-203",
+        "donor_name": "Campus Kindness Club (Demo)",
+        "donor_locality": "Karol Bagh",
+        "item_type": "Woollen Socks",
+        "quantity_allocated": 20,
+        "matched_at": "2026-12-15T15:05:00+00:00"
+      }
+    ],
+    "is_demo": true,
+    "created_at": "2026-12-15T12:00:00+00:00",
+    "updated_at": "2026-12-15T15:05:00+00:00"
+  },
+  {
+    "request_id": "REQ-DEMO-105",
+    "name": "Dwarka Elder Care Drive (Demo)",
+    "contact": "demo.dwarka@example.org",
+    "locality": "Dwarka",
+    "item_type": "Shawls",
+    "quantity_requested": 6,
+    "quantity_matched": 0,
+    "description": "Soft warm shawls for senior citizens. [Fictional demo record]",
+    "status": "Pending",
+    "allocations": [],
+    "is_demo": true,
+    "created_at": "2026-12-17T07:45:00+00:00",
+    "updated_at": "2026-12-17T07:45:00+00:00"
+  }
+]

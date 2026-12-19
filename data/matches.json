@@ -1,0 +1,41 @@
+[
+  {
+    "match_id": "MAT-DEMO-001",
+    "request_id": "REQ-DEMO-101",
+    "donation_id": "DON-DEMO-201",
+    "requester_name": "Asha Shelter Home (Demo)",
+    "requester_locality": "Connaught Place",
+    "donor_name": "Rohan Kapoor (Demo)",
+    "donor_locality": "Connaught Place",
+    "item_type": "Blankets",
+    "quantity_allocated": 10,
+    "matched_at": "2026-12-10T10:15:00+00:00",
+    "is_demo": true
+  },
+  {
+    "match_id": "MAT-DEMO-002",
+    "request_id": "REQ-DEMO-102",
+    "donation_id": "DON-DEMO-202",
+    "requester_name": "Sunrise Community Kitchen (Demo)",
+    "requester_locality": "Lajpat Nagar",
+    "donor_name": "Meera Nair (Demo)",
+    "donor_locality": "Lajpat Nagar",
+    "item_type": "Jackets",
+    "quantity_allocated": 5,
+    "matched_at": "2026-12-12T11:20:00+00:00",
+    "is_demo": true
+  },
+  {
+    "match_id": "MAT-DEMO-003",
+    "request_id": "REQ-DEMO-104",
+    "donation_id": "DON-DEMO-203",
+    "requester_name": "Karol Bagh Relief Point (Demo)",
+    "requester_locality": "Karol Bagh",
+    "donor_name": "Campus Kindness Club (Demo)",
+    "donor_locality": "Karol Bagh",
+    "item_type": "Woollen Socks",
+    "quantity_allocated": 20,
+    "matched_at": "2026-12-15T15:05:00+00:00",
+    "is_demo": true
+  }
+]
